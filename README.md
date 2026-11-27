@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @gjflook
-- 👀 I’m interested in learning Python, Ansible, Jenkins, Jinja etc.
+- 👀 I’m interested in learning Python
 - 🌱 I’m currently learning Python
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me gareth.flook@gmail.com
